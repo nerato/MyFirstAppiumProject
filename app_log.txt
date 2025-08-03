@@ -1,0 +1,7 @@
+[2025-07-15 10:00:01] INFO: Application started.
+[2025-07-15 10:00:05] DEBUG: User 'testuser' logged in.
+[2025-07-15 10:00:10] ERROR: NullPointerException occurred in module X.
+[2025-07-15 10:00:15] INFO: Data processed successfully.
+[2025-07-15 10:00:20] WARN: Deprecated feature used.
+[2025-07-15 10:00:25] ERROR: Connection refused to database.
+[2025-07-15 10:00:30] INFO: All tasks completed.

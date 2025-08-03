@@ -1,0 +1,2 @@
+[2025-07-15 10:00:10] ERROR: NullPointerException occurred in module X.
+[2025-07-15 10:00:25] ERROR: Connection refused to database.
