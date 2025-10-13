@@ -1,6 +1,7 @@
 import org.junit.jupiter.api.BeforeEach;
 import io.qameta.allure.Description;
 import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
@@ -26,7 +27,7 @@ public class CalculatorTest extends BaseTest{
         "2, 5, 7",
         "9, 6, 15",
         "0, 8, 8",
-        "1, 1, 12"
+        "1, 1, 2"
     })
 
     void addNumbersTest(String num1, String num2, String expectedResult) {
@@ -53,7 +54,7 @@ public class CalculatorTest extends BaseTest{
             "2, 3, 6",
             "3, 6, 18",
             "4, 2, 8",
-            "5, 0, 10"
+            "5, 0, 0"
     })
 
     void multiplyNumbersTest(String num1, String num2, String expectedResult) {
@@ -66,5 +67,16 @@ public class CalculatorTest extends BaseTest{
         String actualResult = calculatorPage.getResult();
 
         assertEquals(expectedResult, actualResult, "Результат умножения " + num1 + " и " + num2 + " некорректен");
+    }
+
+    @Test
+    void clearTest() {
+        String expectedResult = "";
+        calculatorPage.pressDigit("9");
+        calculatorPage.pressClear();
+
+        String actualResult = calculatorPage.getResult();
+
+        assertEquals(expectedResult, actualResult, "Некорректный результат очистки");
     }
 }
